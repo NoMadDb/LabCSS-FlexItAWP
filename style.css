@@ -1,0 +1,154 @@
+   * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(145deg, #1a2a36 0%, #0e1a24 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Segoe UI', 'Roboto', 'Inter', system-ui, sans-serif;
+            padding: 30px;
+        }
+
+        
+        .container {
+            border: 3px solid rgb(228, 194, 0);
+            border-radius: 28px;
+            padding: 20px 24px;
+            width: 860px;
+            max-width: 95vw;
+            background: rgba(20, 30, 38, 0.7);
+            backdrop-filter: blur(3px);
+            box-shadow: 0 25px 40px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+            
+            
+            display: flex;
+            flex-direction: row;     
+            justify-content: flex-start;
+            align-items: stretch;     
+            flex-wrap: nowrap;
+            gap: 14px;               
+            
+          
+            height: 420px;
+        }
+
+       
+        .elem {
+            background: linear-gradient(135deg, rgb(178, 218, 0) 0%, rgb(148, 188, 0) 100%);
+            border-radius: 20px;
+            font-weight: 800;
+            font-size: 2.2rem;
+            color: #1e2c1a;
+            text-shadow: 0 2px 4px rgba(255, 255, 180, 0.8);
+            
+          
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            
+            box-shadow: 0 12px 18px -8px rgba(0, 0, 0, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.5);
+            transition: all 0.2s ease;
+            cursor: default;
+            
+           
+            width: 90px;
+            transition: width 0.2s, background 0.2s, transform 0.2s;
+        }
+
+       
+        .elem-2, .elem-3, .elem-5, .elem-6 {
+            align-self: stretch;
+        }
+        
+      
+        .elem-1, .elem-4 {
+            align-self: center;      
+            height: auto;           
+           
+            height: 80px;           
+        }
+        
+       
+        .elem-1, .elem-4 {
+            background: linear-gradient(135deg, #c5ea30, #a8d010);
+            box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+        }
+
+       
+        .elem:hover {
+            transform: translateY(-4px);
+            filter: brightness(1.05);
+            background: radial-gradient(circle at 30% 20%, rgb(200, 240, 0), rgb(150, 195, 0));
+        }
+        
+      
+        @media (max-width: 750px) {
+            .container {
+                height: 340px;
+                gap: 10px;
+                padding: 15px;
+            }
+            .elem {
+                width: 70px;
+                font-size: 1.6rem;
+            }
+            .elem-1, .elem-4 {
+                height: 65px;
+            }
+        }
+        
+        @media (max-width: 580px) {
+            .container {
+                height: 280px;
+                gap: 8px;
+            }
+            .elem {
+                width: 55px;
+                font-size: 1.3rem;
+                border-radius: 14px;
+            }
+            .elem-1, .elem-4 {
+                height: 55px;
+            }
+        }
+        
+      
+        .legend {
+            position: fixed;
+            bottom: 18px;
+            right: 20px;
+            background: rgba(0,0,0,0.6);
+            backdrop-filter: blur(8px);
+            padding: 6px 18px;
+            border-radius: 40px;
+            font-size: 0.85rem;
+            font-family: monospace;
+            color: #ffea9e;
+            border-right: 3px solid rgb(228,194,0);
+            pointer-events: none;
+            z-index: 100;
+            letter-spacing: 0.3px;
+        }
+        
+
+        .elem-2, .elem-3, .elem-5, .elem-6 {
+            border-left: 2px solid rgba(255, 215, 0, 0.5);
+            border-right: 2px solid rgba(255, 215, 0, 0.3);
+        }
+        
+     .elem {
+    overflow: hidden;  /* обрезаем лишнее */
+}
+
+.elem img {
+    width: auto;
+    height: 100%;
+    object-fit: cover;
+    transform: rotate(90deg) scale(0.8);
+    /* scale увеличивает, чтобы заполнить пустоты */
+}
